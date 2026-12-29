@@ -7,6 +7,8 @@ I build multi-agent assistants and automate business workflows.
 ### 🚀 Featured projects
 - [**Pandu JKN**](https://github.com/B512-Detta/pandu-jkn): multi-agent health insurance assistant. I built the triage agent, JWT auth, and session APIs.
 - [**Nusantara CRM Assistant**](https://github.com/B512-Detta/nusantara-crmassistant): sales CRM chatbot on synthetic data. I built the dataset, the dropped-lead agent, and the deploy scripts.
+- [**Anomali IDX + Valuation Gap**](https://github.com/B512-Detta/sectorshackathon-wniseumurhidup)
+Watchlist that flags unusual trading volume on the Indonesia Stock Exchange and compares valuations with peers.
 
 ### 🛠️ Tech stack
 **AI:** LangChain · LangGraph · RAG · Qdrant · TensorFlow
