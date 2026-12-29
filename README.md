@@ -1,6 +1,6 @@
 # Hi, I'm Bernadetta (Detta) 👋
 
-**AI & RPA Engineer** with 3+ years in Python, LLM applications, computer vision, and automation.
+**AI & RPA Engineer** with 4+ years in Python, LLM applications, computer vision, and automation.
 
 I build multi-agent assistants and automate business workflows.
 
